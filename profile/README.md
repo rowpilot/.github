@@ -27,7 +27,8 @@
 Rowpilot is a desktop app for macOS, Windows and Linux that helps you manage and explore your local or remote files and databases.
 
 - **Databases:**
-  - PostgreSQL (including Neon, AWS Aurora,...), MySQL / MariaDB, SQLite, Redis (and Redis compatible, DuckDB
+  - PostgreSQL (including Neon, AWS Aurora,...), MySQL / MariaDB, SQLite, Redis (and Redis compatible), DuckDB
+  - Apache Cassandra, ScyllaDB, Amazon DynamoDB, Amazon CloudWatch Logs
 - **Files as a database:**
   - Parquet, CSV and XLSX from local disk or remote storage
   - Remote storage support: AWS S3 and S3-compatible, Google Cloud Storage, Cloudflare R2, Azure Blob / ADLS, HTTP
