@@ -33,7 +33,7 @@ Rowpilot is a desktop app for macOS, Windows and Linux that helps you manage and
   - Parquet, CSV and XLSX from local disk or remote storage
   - Remote storage support: AWS S3 and S3-compatible, Google Cloud Storage, Cloudflare R2, Azure Blob / ADLS, HTTP
 - **AI agents:**
-  - Connect Claude, Codex, Cursor or any OpenAI-compatible API with your own keys
+  - Connect Claude, Codex, Cursor, Antigravity or any OpenAI-compatible API with your own keys
   - Get help with SQL, explore the data, multiple tools, persmission system, read-only connection
 - **MCP support**
   - Connect any Agent using MCP
@@ -43,6 +43,8 @@ Rowpilot is a desktop app for macOS, Windows and Linux that helps you manage and
 - **Local and secure first:**
   - Credentials in OS keychain
   - Read-only connection support
+  - Dedicated AI database connection
+  - SSH tunnel support
   - Agents read only what you allow
 
 ## Getting started
